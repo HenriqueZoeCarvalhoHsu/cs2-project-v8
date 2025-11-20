@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grenade Mechanics - CS2 Guide</title>
+    <link rel="stylesheet" href="formatos.css">
+    <link rel="stylesheet" href="mecanicas.css">
+</head>
+
+<body>
+    <nav id="navbar">
+        <a href="index.html" class="logo-link">
+            <img src="Imagens/cs2logo.png" alt="Counter-Strike 2 Logo">
+        </a>
+
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <div class="nav-links" id="navLinks">
+            <a href="sobreojogo.html">About</a>
+            <a href="historia.html">History</a>
+            <a href="mapas.html">Maps</a>
+            <a href="guia.html">Guide</a>
+            <a href="torneios.html">Tournaments</a>
+        </div>
+    </nav>
+
+    <div class="mechanics-hero">
+        <h1>Grenade Mechanics</h1>
+        <p>Master utility to control the map and win rounds</p>
+    </div>
+
+    <div class="mechanics-content">
+        <div class="content-wrapper">
+
+            <section class="mechanic-section">
+                <h2>Understanding Utility</h2>
+                <p>
+                    Grenades, commonly called "utility," are essential tools in Counter-Strike 2 that often determine round outcomes more than raw aim. Professional teams spend countless hours practicing grenade lineups and coordinated utility usage. Mastering grenades separates tactical players from those who rely solely on gunplay.
+                </p>
+                <p>
+                    In CS2, grenades have been refined with the Source 2 engine, featuring improved physics, realistic smoke behaviors, and enhanced visual effects. Understanding each grenade type and how to use them effectively is crucial for competitive play.
+                </p>
+
+                <img src="Imagens/granadas.jpg" alt="CS2 grenade types" class="mechanic-image">
+                <p class="image-caption">The complete arsenal of grenades available in CS2</p>
+
+                <h3>Grenade Types Overview</h3>
+                <p>
+                    CS2 features five types of grenades, each serving specific tactical purposes. Players can carry one of each type (except flashbangs, which allow two):
+                </p>
+
+                <div class="sub-mechanics-grid">
+
+                    
+                    <div class="sub-mechanic-card">
+                        <h3>HE Grenade</h3>
+                        <p><strong>Cost:</strong> $300</p>
+                        <p><strong>Damage:</strong> Up to 98 HP (center of explosion)</p>
+                        <p>High Explosive grenades deal damage in a radius. Perfect for:</p>
+                        <ul>
+                            <li>Damaging grouped enemies</li>
+                            <li>Forcing enemies to move</li>
+                            <li>Finishing low-health opponents</li>
+                            <li>Clearing common hiding spots</li>
+                        </ul>
+                    </div>
+
+                    
+                    <div class="sub-mechanic-card">
+                        <h3>Smoke Grenade</h3>
+                        <p><strong>Cost:</strong> $300</p>
+                        <p><strong>Duration:</strong> ~18 seconds</p>
+                        <p>Creates a smoke cloud that blocks vision. Essential for:</p>
+                        <ul>
+                            <li>Blocking sniper sightlines</li>
+                            <li>Executing bomb site takes</li>
+                            <li>Safe bomb plants</li>
+                            <li>Cutting off map sections</li>
+                            <li>Denying information to enemies</li>
+                        </ul>
+                    </div>
+
+                    
+                    <div class="sub-mechanic-card">
+                        <h3>Flashbang</h3>
+                        <p><strong>Cost:</strong> $200</p>
+                        <p><strong>Max Carry:</strong> 2</p>
+                        <p>Blinds players looking at it. Critical for:</p>
+                        <ul>
+                            <li>Entry fragging</li>
+                            <li>Peeking aggressive angles</li>
+                            <li>Retaking bomb sites</li>
+                            <li>Stopping rushes</li>
+                            <li>Creating openings in stalemates</li>
+                        </ul>
+                    </div>
+
+                    
+                    <div class="sub-mechanic-card">
+                        <h3>Molotov / Incendiary</h3>
+                        <p><strong>Cost:</strong> $400 (T) / $600 (CT)</p>
+                        <p><strong>Duration:</strong> 7 seconds</p>
+                        <p>Creates a fire that damages and denies area. Used for:</p>
+                        <ul>
+                            <li>Delaying pushes</li>
+                            <li>Clearing corners</li>
+                            <li>Post-plant situations</li>
+                            <li>Forcing position changes</li>
+                            <li>Time wasting</li>
+                        </ul>
+                    </div>
+
+                    
+                    <div class="sub-mechanic-card">
+                        <h3>Decoy Grenade</h3>
+                        <p><strong>Cost:</strong> $50</p>
+                        <p><strong>Duration:</strong> 15 seconds</p>
+                        <p>Mimics gunfire and shows on radar. Useful for:</p>
+                        <ul>
+                            <li>Faking presence elsewhere</li>
+                            <li>Baiting enemy rotations</li>
+                            <li>Creating audio distractions</li>
+                            <li>Budget utility rounds</li>
+                        </ul>
+                    </div>
+
+                </div>
+
+                <h2>Advanced Grenade Techniques</h2>
+
+                <h3>Throwing Mechanics</h3>
+                <p>CS2 offers three throw types, each with different trajectories and applications:</p>
+
+                <div class="highlight-box">
+                    <h4>Three Throw Types</h4>
+                    <ul>
+                        <li><strong>Left Click (Full Throw):</strong> Maximum distance and speed. Use for long-range lineups.</li>
+                        <li><strong>Right Click (Underhand):</strong> Short distance with arc. Perfect for close-range precise placements.</li>
+                        <li><strong>Both Clicks (Medium):</strong> Mid-range throw combining speed and arc. Most versatile option.</li>
+                    </ul>
+                </div>
+
+                <h3>Jump Throws</h3>
+                <p>
+                    Jump throws allow grenades to reach positions impossible with standing throws. In CS2, jump throw binds are built into the game, making them tournament-legal and consistent.
+                </p>
+
+                <div class="tip-box">
+                    <h4>Setting Up Jump Throw</h4>
+                    <p><strong>Command:</strong> Add to your autoexec.cfg:</p>
+                    <p><code>alias "+jumpthrow" "+jump;-attack"</code></p>
+                    <p><code>alias "-jumpthrow" "-jump"</code></p>
+                    <p><code>bind "x" "+jumpthrow"</code></p>
+                    <p>Replace "x" with your preferred key. This ensures consistent jump throws every time.</p>
+                </div>
+
+                <h3>Smoke Lineups</h3>
+                <p>
+                    Smoke grenades require precise lineups to consistently land in strategic locations. Professional teams have dozens of smoke lineups memorized for each map.
+                </p>
+
+                <div class="sub-mechanic-card">
+                    <h3>Deep Smokes</h3>
+                    <p>
+                        These land deep in defended areas, blocking CT rotations and off-angles. Essential for site executes. Examples include Mirage CT spawn smoke or Inferno library smoke.
+                    </p>
+                </div>
+
+                <div class="sub-mechanic-card">
+                    <h3>One-Way Smokes</h3>
+                    <p>
+                        Partially deployed smokes on elevated surfaces allow defenders to see attackers' feet while remaining hidden. These are powerful but require perfect placement and understanding of sight lines.
+                    </p>
+                </div>
+
+                <div class="sub-mechanic-card">
+                    <h3>Fast Smokes</h3>
+                    <p>
+                        Quick, on-the-run smokes that don't require perfect lineups. Used for improvisation and fast executes where precision is sacrificed for speed.
+                    </p>
+                </div>
+
+                <h3>Flashbang Techniques</h3>
+
+                <div class="two-column">
+                    <div class="column">
+                        <h4>Pop Flashes</h4>
+                        <p>Flashbangs that explode immediately upon entering the enemy's view, giving no time to turn away. Bounce them off walls, ceilings, or throw them high to minimize exposure time.</p>
+                    </div>
+                    <div class="column">
+                        <h4>Team Flashes</h4>
+                        <p>Coordinated flashes where a teammate throws while you peek. Communication is crucial. Call "flashing for you" so teammates know to peek aggressively while enemies are blinded.</p>
+                    </div>
+                </div>
+
+                <div class="highlight-box">
+                    <h4>⚠️ Avoiding Team Flashes</h4>
+                    <p>
+                        Always communicate before throwing flashbangs. In CS2, team flash damage has been adjusted to discourage careless utility usage. Call out your flashes clearly and wait for teammates to acknowledge before throwing.
+                    </p>
+                </div>
+
+                <h3>Molotov Strategies</h3>
+
+                <div class="sub-mechanic-card">
+                    <h3>Post-Plant Molotovs</h3>
+                    <p>
+                        After planting the bomb, molotovs delay defuse attempts. Learn to throw molotovs that cover the bomb from safe positions. This forces CTs to wait or take damage, burning precious seconds off the clock.
+                    </p>
+                </div>
+
+                <div class="sub-mechanic-card">
+                    <h3>Clearing Molotovs</h3>
+                    <p>
+                        Throw molotovs into corners and common hiding spots before entering areas. Enemies must either reveal themselves or take significant damage. Particularly effective in close quarters like Inferno apartments.
+                    </p>
+                </div>
+
+                <div class="sub-mechanic-card">
+                    <h3>Extinguishing with Smokes</h3>
+                    <p>
+                        Smoke grenades extinguish molotov fires instantly in CS2. This creates interesting counterplay where attackers molly, defenders smoke it out, then attackers re-molly. This utility exchange is crucial in high-level play.
+                    </p>
+                </div>
+
+                <h3>Utility Economy</h3>
+                <p>Managing utility purchases is as important as weapon economy:</p>
+                <ul>
+                    <li><strong>Full Buy Rounds:</strong> Purchase complete utility set ($1000+ in grenades)</li>
+                    <li><strong>Force Buy:</strong> Priority to smokes and flashes, skip HE and molotov if needed</li>
+                    <li><strong>Eco Rounds:</strong> Save utility for next round, unless a specific play requires it</li>
+                    <li><strong>Anti-Eco:</strong> Molotovs and HE grenades are particularly effective against unarmored opponents</li>
+                </ul>
+
+                <div class="tip-box">
+                    <h4>Practice Methods</h4>
+                    <p><strong>Practice Mode:</strong> Use sv_cheats 1 and sv_infinite_ammo 1 to practice lineups without time pressure.</p>
+                    <p><strong>Lineup Maps:</strong> Download workshop maps dedicated to grenade lineups for each map.</p>
+                    <p><strong>Watch Pros:</strong> Study professional demos to learn which utility they prioritize in different situations.</p>
+                    <p><strong>Custom Games:</strong> Practice utility executes with your team in private servers.</p>
+                </div>
+
+                <h3>Advanced Utility Coordination</h3>
+                <p>Solo utility is good; coordinated team utility is game-changing. Professional teams synchronize utility to completely overwhelm defenders:</p>
+
+                <div class="highlight-box">
+                    <h4>Standard Site Execute</h4>
+                    <ol>
+                        <li><strong>Smoke Deep Positions:</strong> Block CT rotations and off-angles</li>
+                        <li><strong>Molotov Common Spots:</strong> Force defenders out of default positions</li>
+                        <li><strong>Flash Entry Points:</strong> Blind defenders as team enters</li>
+                        <li><strong>HE Grenade Spam:</strong> Damage grouped defenders</li>
+                        <li><strong>Execute Together:</strong> Enter site immediately after utility lands</li>
+                    </ol>
+                </div>
+
+                <h3>CS2 Smoke Mechanics Update</h3>
+                <p>CS2 introduced revolutionary smoke mechanics that react to the environment:</p>
+                <ul>
+                    <li><strong>Volumetric Smokes:</strong> Smokes are now 3D volumes rather than sprites</li>
+                    <li><strong>Bullet Interaction:</strong> Bullets temporarily create holes in smoke clouds</li>
+                    <li><strong>HE Grenade Clearing:</strong> HE grenades temporarily disperse smoke</li>
+                    <li><strong>Dynamic Movement:</strong> Smokes react to wind and explosions realistically</li>
+                </ul>
+
+                <div class="highlight-box">
+                    <h4>💡 Pro Tip: Utility Baiting</h4>
+                    <p>
+                        Force enemies to waste utility before executes. Fake pressure on one site to drain defender utility, then execute on the other site when they're low on grenades. This meta-game within the game is crucial at high levels.
+                    </p>
+                </div>
+
+            </section>
+
+        </div>
+    </div>
+
+    <footer class="cs2-footer">
+        <div class="footer-container">
+            <div class="footer-logo">
+                <h2>CS<span>2</span> Zone</h2>
+                <p>Your complete portal for everything Counter-Strike 2.</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Useful Links</h3>
+                <ul>
+                    <li><a href="#">News</a></li>
+                    <li><a href="#">Guides</a></li>
+                    <li><a href="#">Maps</a></li>
+                    <li><a href="#">Weapons</a></li>
+                    <li><a href="#">Updates</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-social">
+                <h3>Follow Us</h3>
+                <ul>
+                    <li><a href="#">Discord</a></li>
+                    <li><a href="#">Twitter</a></li>
+                    <li><a href="#">YouTube</a></li>
+                    <li><a href="#">Twitch</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-newsletter">
+                <h3>Author</h3>
+                <p>Henrique Zoe Carvalho Hsu</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="menu-hamburger.js" defer></script>
+</body>
+
+</html>
